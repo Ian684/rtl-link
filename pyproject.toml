@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rtl-link"
+version = "0.1.0"
+description = "Zero-dependency multi-file Verilog RTL hierarchy linker, parameterized port-width auditor, and auto-wrapper generator"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+rtl-link = "rtl_link.cli:main"
